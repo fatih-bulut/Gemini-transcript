@@ -1,0 +1,4 @@
+playwright>=1.44.0
+fpdf2>=2.7.9
+pywin32>=306
+pycryptodome>=3.20.0
